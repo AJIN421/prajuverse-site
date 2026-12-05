@@ -1,0 +1,160 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#310911">
+  <meta name="description" content="PrajuVerse — an independent fan-made tribute celebrating Prajakta Mali's public work and artistic journey.">
+  <title>PrajuVerse | A Fan Tribute to Prajakta Mali</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="site-header">
+  <a class="brand" href="#home" aria-label="PrajuVerse home">
+    <span class="brand-mark">पा</span><span><b>Prajakta Mali</b><small>CURATED BY @MARATHI_HIT_12</small></span>
+  </a>
+  <button class="menu-toggle" id="menuToggle" aria-label="Open navigation">☰</button>
+  <nav id="mainNav">
+    <a href="#discover">Discover</a><a href="#journey">Journey &amp; Heritage</a>
+    <a href="#filmography">Filmography</a>
+    <a href="#honors">Honors</a>
+    <a href="#creator">Fanpage Hub</a>
+    <a class="nav-cta" href="#fanwall">Fan Tribute Wall</a>
+  </nav>
+</header>
+
+<main>
+<section class="hero dark-section" id="home">
+  <div class="hero-copy">
+    <div class="eyebrow-pill"><span>●</span> @marathi_hit_12 Exclusive Tribute <span>•</span> मराठी कलाविश्वाची अभिमान</div>
+    <h1>Celebrating the Grace &amp;<br>Legacy of <em>Prajakta Mali</em></h1>
+    <p class="roles">Actress <i>✦</i> Producer <i>✦</i> Poet <i>✦</i> Classical Dancer <i>✦</i> Host</p>
+    <p class="hero-description">From classical Bharatanatyam stages in Pune to silver-screen milestones like <em>Phullwanti</em>, <em>Chandramukhi</em>, and household laughter on <em>Maharashtrachi Hasyajatra</em> — explore the multifaceted artistry of Maharashtra's beloved performer.</p>
+    <div class="hero-actions"><a class="button gold-button" href="#filmography">Explore Filmography &amp; Shows</a><a class="button outline-button" href="#fanwall">Write a Fan Tribute ✍️</a></div>
+    <div class="hero-stats"><div><b>15+</b><span>Years in Cinema &amp; TV</span></div><div><b>Filmfare</b><span>Best Actress (Phullwanti)</span></div><div><b>प्रभा</b><span>Published Poet &amp; Founder</span></div></div>
+  </div>
+  <aside class="portrait-card">
+    <img src="assets/prajakta-portrait-reference.jpg" alt="Portrait shown in the supplied fanpage design reference">
+    <h3>“कलेची साधना आणि शब्दांची प्रगल्भता”</h3>
+    <p>Devotion to classical dance, cinema, and Marathi literature</p>
+    <div class="chips"><span>Bharatanatyam Visharad</span><span>PrajaktaRaj</span><span>Shivoham</span></div>
+    <small class="portrait-credit">Fanpage visual reference · @marathi_hit_12</small>
+  </aside>
+</section>
+
+<section class="section cream-section" id="journey">
+  <div class="section-heading centered">
+    <span class="kicker">THE ARTIST BEHIND THE SPOTLIGHT</span>
+    <h2>Roots, Rhythm &amp; Renaissance</h2>
+    <p>Born on <strong>August 8, 1989</strong> in <strong>Pandharpur</strong> and raised in the cultural heartland of <strong>Pune</strong>, Prajakta Mali embodies the rare blend of classical discipline, poetic depth, and entrepreneurial vision.</p>
+  </div>
+  <div class="journey-grid">
+    <article class="info-card"><span class="icon">♧</span><label>ACADEMIC &amp; CLASSICAL MASTERY</label><h3>Lalit Kala Kendra Alumna</h3><p>Holds a Master of Arts (MA) in Performing Arts specializing in Bharatanatyam from Lalit Kala Kendra, Savitribai Phule Pune University, and was awarded the Ministry of Culture scholarship for higher studies.</p></article>
+    <article class="info-card"><span class="icon teal">▤</span><label>MARATHI LITERATURE</label><h3>‘Prajakta Prabha’ Poet</h3><p>Authored her acclaimed Marathi poetry anthology <strong>‘प्राजक्तप्रभा’ (Prajakta Prabha)</strong>, earning the prestigious Maharashtra Sahitya Parishad Sunitabai Smruti Sahitya Puraskar in 2024.</p></article>
+    <article class="info-card"><span class="icon wine">✧</span><label>HERITAGE CRAFTSMANSHIP</label><h3>Founder of ‘Prajaktraraj’</h3><p>Launched ‘प्राजक्तराज’ (Prajaktraraj), a traditional Maharashtrian jewelry brand reviving authentic Peshwai, Maratha, and temple-inspired ornaments crafted by local artisans.</p></article>
+    <article class="info-card"><span class="icon">▦</span><label>CINEMA PRODUCTION</label><h3>Producer of ‘Phullwanti’</h3><p>Stepped into film production with the grand historical musical <strong>Phullwanti (2024)</strong> under Shivoham Creations, winning critical acclaim, box-office love, and Filmfare Best Actress honors.</p></article>
+  </div>
+</section>
+
+<section class="section sand-section" id="filmography">
+  <div class="section-top">
+    <div><span class="kicker">SCREEN LEGACY</span><h2>Filmography, Television &amp; OTT</h2><p>Explore Prajakta Mali’s versatile roles across Marathi cinema, beloved television serials, comedy hosting, and gritty OTT series.</p></div>
+    <div class="filter-tabs" role="group" aria-label="Filter filmography">
+      <button class="active" data-filter="All">All (17)</button><button data-filter="Movies">Movies (10)</button><button data-filter="TV & Hosting">TV &amp; Hosting (5)</button><button data-filter="Web Series">Web Series (2)</button>
+    </div>
+  </div>
+  <label class="search-box">⌕ <input id="filmSearch" type="search" placeholder="Search title, character, or year (e.g., Phullwanti, Meghna, 2022)"></label>
+  <div class="film-grid" id="filmGrid">
+    <article class="film-card" data-type="Movies"><div class="card-meta"><span>Movies</span><time>2024</time></div><h3>Phullwanti</h3><b>Phullwanti (Lead Actor &amp; Producer)</b><p>Set in the Peshwa era, Prajakta essays a renowned classical dancer-courtesan in her debut production under Shivoham Creations.</p><footer>✦ Filmfare Marathi Best Actress Winner</footer></article>
+    <article class="film-card" data-type="Movies"><div class="card-meta"><span>Movies</span><time>2025</time></div><h3>ChikiChiki BooBoomBoom</h3><b>Lead Ensemble</b><p>A vibrant reunion comedy-drama filled with high-energy humor, friendship, and contemporary Marathi flair.</p><footer>✦ 2025 Marathi Comedy Entertainer</footer></article>
+    <article class="film-card" data-type="Movies"><div class="card-meta"><span>Movies</span><time>2023</time></div><h3>Teen Adkun Sitaram</h3><b>Key Lead Role</b><p>A breezy, chaotic comedy exploring three carefree friends whose lives take an unexpected turn.</p><footer>✦ Youthful Comedy-Drama</footer></article>
+    <article class="film-card" data-type="Movies"><div class="card-meta"><span>Movies</span><time>2022</time></div><h3>Chandramukhi</h3><b>Special Appearance — ‘Sawaal Jawaab’</b><p>Delivered one of Marathi cinema’s most celebrated dance face-offs with unmatched grace and classical precision.</p><footer>✦ Iconic Classical Jugalbandi</footer></article>
+    <article class="film-card" data-type="Movies"><div class="card-meta"><span>Movies</span><time>2022</time></div><h3> Pawankhind</h3><b>Shrimant Bhavanibai Bandal</b><p>Portrayed the courageous and dignified Shrimant Bhavanibai Bandal in Digpal Lanjekar’s acclaimed historical drama.</p><footer>✦ Blockbuster Historical Epic</footer></article>
+    <article class="film-card" data-type="Movies"><div class="card-meta"><span>Movies</span><time>2022</time></div><h3>Y</h3><b>Lead Protagonist</b><p>A gripping investigative drama tackling sensitive social realities with powerful dramatic restraint.</p><footer>✦ Critically Acclaimed Social Thriller</footer></article>
+    <article class="film-card" data-type="Movies"><div class="card-meta"><span>Movies</span><time>2021</time></div><h3>Pandu</h3><b>Karunatai Pathare</b><p>Starred opposite Bhau Kadam and Kushal Badrike in Viju Mane’s festive musical comedy.</p><footer>✦ Musical Comedy Hit</footer></article>
+    <article class="film-card" data-type="Movies"><div class="card-meta"><span>Movies</span><time>2019</time></div><h3>Dokyala Shot</h3><b>Subbulakshmi</b><p>Shined as a spirited Tamil bride-to-be in a hilarious wedding-eve misadventure.</p><footer>✦ Cross-Cultural Romantic Comedy</footer></article>
+    <article class="film-card" data-type="Movies"><div class="card-meta"><span>Movies</span><time>2017</time></div><h3>Hampi</h3><b>Girija</b><p>Her nuanced portrayal of Girija amidst the ruins of Hampi remains a fan-favorite performance.</p><footer>✦ Cult Travel &amp; Self-Discovery Drama</footer></article>
+    <article class="film-card" data-type="Movies"><div class="card-meta"><span>Movies</span><time>2013</time></div><h3>Kho-Kho</h3><b>Suman</b><p>Directed by Kedar Shinde, marking an important big-screen milestone alongside Bharat Jadhav.</p><footer>✦ Early Cinema Milestone</footer></article>
+    <article class="film-card" data-type="TV & Hosting"><div class="card-meta"><span>TV &amp; Hosting</span><time>2018–Present</time></div><h3>Maharashtrachi Hasyajatra</h3><b>Host &amp; Anchor</b><p>The heart and elegance of Maharashtra’s #1 comedy show, admired for her warmth, poetry, and traditional saree styling.</p><footer>✦ Household Icon (‘व्वा दादाव्वा!’)</footer></article>
+    <article class="film-card" data-type="TV & Hosting"><div class="card-meta"><span>TV &amp; Hosting</span><time>2013–2015</time></div><h3>Julun Yeti Reshimgathi</h3><b>Meghna Desai</b><p>Became a household name across Maharashtra as the endearing, relatable Meghna Desai.</p><footer>✦ Cult Television Classic</footer></article>
+    <article class="film-card" data-type="TV & Hosting"><div class="card-meta"><span>TV &amp; Hosting</span><time>2021–2022</time></div><h3>Indian Idol Marathi</h3><b>Show Host</b><p>Brought charm and effortless stage command to Sony Marathi’s flagship musical reality stage.</p><footer>✦ Prime-Time Singing Reality Show</footer></article>
+    <article class="film-card" data-type="TV & Hosting"><div class="card-meta"><span>TV &amp; Hosting</span><time>2020</time></div><h3>Mast Maharashtra</h3><b>Travel Host</b><p>Explored Maharashtra’s forts, cuisine, folk arts, and hidden gems with infectious curiosity.</p><footer>✦ Cultural &amp; Heritage Exploration</footer></article>
+    <article class="film-card" data-type="TV & Hosting"><div class="card-meta"><span>TV &amp; Hosting</span><time>2011–2013</time></div><h3>Suvasini</h3><b>Savitri</b><p>Her memorable television lead role that introduced her expressive acting to Marathi audiences.</p><footer>✦ Breakout Television Lead</footer></article>
+    <article class="film-card" data-type="Web Series"><div class="card-meta"><span>Web Series</span><time>2026</time></div><h3>Devkhel</h3><b>Sarika Nimkar</b><p>A riveting psychological mystery series featuring a tour-de-force performance as Sarika Nimkar.</p><footer>✦ International Iconic Awards Best Actress (2026)</footer></article>
+    <article class="film-card" data-type="Web Series"><div class="card-meta"><span>Web Series</span><time>2022</time></div><h3>RaanBaazaar</h3><b>Ratna</b><p>Shattered her girl-next-door image with a bold, intense, and critically lauded performance in Abhijit Panse’s political thriller.</p><footer>✦ Planet Marathi Best Actress OTT</footer></article>
+  </div>
+  <p class="empty-state" id="emptyState" hidden>No matching titles found.</p>
+</section>
+
+<section class="section dark-section honors" id="honors">
+  <div class="section-heading centered"><span class="kicker gold-text">MILESTONES OF EXCELLENCE</span><h2>Awards &amp; Literary Honors</h2><span class="gold-rule"></span></div>
+  <div class="honor-grid">
+    <article class="honor-card"><span class="honor-icon">★</span><div><label>2025 • Cinema</label><h3>Filmfare Awards Marathi — Best Actress</h3><b>For <em>Phullwanti</em></b><p>Honored with the iconic Black Lady for her breathtaking classical dance portrayal and dramatic depth in the titular role of Phullwanti.</p></div></article>
+    <article class="honor-card"><span class="honor-icon">▰</span><div><label>2024 • Literature</label><h3>Maharashtra Sahitya Parishad Puraskar</h3><b>Sunitabai Smruti Sahitya Puraskar for ‘Prajakta Prabha’</b><p>Recognized by Maharashtra’s premier literary institution for her lyrical sensitivity and contribution to contemporary Marathi poetry.</p></div></article>
+    <article class="honor-card"><span class="honor-icon">♛</span><div><label>2026 • Lifetime Artistry</label><h3>Ma. Deenanath Mangeshkar Chitrapat Seva Puraskar</h3><b>Distinguished Service to Marathi Cinema &amp; Performing Arts</b><p>Bestowed by the Mangeshkar family trust celebrating her dedication as an actor, classical dancer, and cultural ambassador.</p></div></article>
+    <article class="honor-card"><span class="honor-icon">◇</span><div><label>2026 • OTT Excellence</label><h3>International Iconic Awards — Best Actress (Web Series)</h3><b>For Sarika Nimkar in <em>Devkhel</em></b><p>Celebrated for her gripping, layered performance in the 2026 thriller series Devkhel, following her earlier OTT triumph in RaanBaazaar.</p></div></article>
+  </div>
+</section>
+
+<section class="section cream-section creator" id="creator">
+  <div class="creator-banner"><div><span class="mini-pill">INSTAGRAM CREATOR HUB • @MARATHI_HIT_12</span><h2>Viral Reels &amp; Iconic Moments Collection</h2><p>Curated edits, classical dance masterpieces, and iconic “वाह दादा वाह!” Hasyajatra moments featured on <strong>@marathi_hit_12</strong>. </p></div><button class="button gold-button" id="copyHandle">Copy @marathi_hit_12 ⧉</button></div>
+  <div class="reel-grid">
+    <article class="reel-card"><div class="reel-art art-one"><span>Classical Dance</span><b>▶</b><h3>फुलवंती</h3><small>Phullwanti Title Track • 2024</small></div><div class="reel-body"><h3>“Phullwanti” Royal Kathak &amp; Lavani</h3><p>Every mudra, ghungroo beat, and Peshwai expression that won Maharashtra’s heart and the Filmfare trophy.</p><button class="copy-caption" data-caption="फुलवंतीच्या प्रत्येक अदाकारीतून मराठी संस्कृतीचा सुंदर आविष्कार! ✨"⧉</div></article>
+ <article class="reel-card"><div class="reel-art art-two"><span>Iconic Jugalbandi</span><b>▶</b><h3>सवाल जवाब</h3><small>Chandramukhi • 2022</small></div><div class="reel-body"><h3>“Sawaal Jawaab” Dance Face-Off</h3><p>Electrifying stage presence and fierce classical footwork alongside Amruta Khanvilkar in Chandramukhi.</p><button class="copy-caption" data-caption="कलेचा ठेका, नजरेतील आत्मविश्वास आणि अदाकारीचा जलवा! 💫"></article>
+    <article class="reel-card"><div class="reel-art art-three"><span>Evergreen Retro</span><b>▶</b><h3>गोमू संगतीनं</h3><small>Viral Dance Tribute</small></div><div class="reel-body"><h3>“Gomu Sangtina” Coastal Grace</h3><p>Effortless expressions, infectious smile, and traditional grace celebrating timeless Marathi melody.</p><button class="copy-caption" data-caption="कोकणचा गोडवा आणि प्राजक्ताच्या अदाकारीची मोहिनी! 🌸"></article>
+    <article class="reel-card"><div class="reel-art art-four"><span>Comedy &amp; Hosting</span><b>▶</b><h3>वाह दादा वाह!</h3><small>Maharashtrachi Hasyajatra</small></div><div class="reel-body"><h3>Hasyajatra Hosting &amp; Saree Looks</h3><p>Unfiltered laughter, poetic introductions, and iconic Paithani &amp; Prajaktraraj styling every week since 2018.</p><button class="copy-caption" data-caption="हास्याची मैफल आणि प्राजक्ताच्या सूत्रसंचालनाची खास शैली! ❤️"></article>
+  </div>
+</section>
+<section class="section discover-section" id="discover">
+  <div class="section-heading centered"><span class="kicker">EXPLORE • PLAY • CELEBRATE</span><h2>Discover the Universe</h2><p>तुमच्यासाठी काहीतरी खास!</p></div>
+  <div class="discover-grid">
+    <a class="discover-card" href="#gallery"><span class="discover-icon">▧</span><h3>Praju Gallery</h3><p>सुंदर आठवणी</p><b>Explore Gallery →</b></a>
+    <a class="discover-card" href="#daily-quiz"><span class="discover-icon">✿</span><h3>Praju Quiz</h3><p>तुम्ही किती ओळखता?</p><b>Play the Quiz →</b></a>
+    <a class="discover-card" href="#fan-awards"><span class="discover-icon">♛</span><h3>Fan Awards</h3><p>तुमची पसंती निवडा</p><b>Cast Your Vote →</b></a>
+    <a class="discover-card" href="#journey"><span class="discover-icon">✧</span><h3>Her Journey</h3><p>एक सुंदर प्रवास</p><b>Explore Journey →</b></a>
+  </div>
+</section>
+<section class="section cream-section" id="gallery">
+  <div class="section-heading centered"><span class="kicker">A VISUAL SCRAPBOOK</span><h2>Praju Gallery</h2><p>Selected public moments and fan-celebrated milestones. Add only photos you have permission to use.</p></div>
+  <div class="gallery-grid">
+    <figure class="gallery-tile">
+  <img src="assets/gallery/prajuu.jpg"></figure>
+   <figure class="gallery-tile">
+  <img src="assets/gallery/traditional.jpg"></figure>
+    <figure class="gallery-tile">
+  <img src="assets/gallery/prj2.jpg"></figure>
+ <figure class="gallery-tile">
+  <img src="assets/gallery/prj.jpg"></figure>
+
+  </div>
+</section>
+<section class="section sand-section" id="daily-quiz">
+  <div class="section-heading centered"><span class="kicker">A LITTLE FAN CHALLENGE</span><h2>Praju Daily Quiz</h2><p>दररोज एक नवीन प्रश्न सोडवा आणि तुमचं ज्ञान तपासा!</p></div>
+  <div class="daily-quiz-card"><div class="quiz-date" id="quizDate">TODAY'S QUESTION</div><h3 id="quizQuestion">Loading today's question…</h3><div id="quizOptions" class="quiz-options"></div><button class="button gold-button full-width" id="quizSubmit" type="button">Check my answer</button><p id="quizFeedback" class="quiz-feedback" aria-live="polite"></p><small></small></div>
+</section>
+<section class="section cream-section" id="fan-awards">
+  <div class="section-heading centered"><span class="kicker">YOUR VOICE MATTERS</span><h2>PrajuVerse Fan Awards</h2><p>तुमची आवड निवडा आणि मजेत सहभागी व्हा.</p></div>
+  <div class="award-poll-card"><h3>Which type of Praju content would you like us to feature next?</h3><form id="awardPoll"><label><input type="radio" name="awardChoice" value="Traditional looks"> Traditional looks</label><label><input type="radio" name="awardChoice" value="Film and television memories"> Film and television memories</label><label><input type="radio" name="awardChoice" value="Interviews and public appearances"> Interviews and public appearances</label><label><input type="radio" name="awardChoice" value="Fan art and edits"> Fan art and edits</label><button class="button poll-submit" type="submit">Submit my choice</button></form><p class="form-note" id="pollNote">This preview records your choice only in this browser. Connect a shared form to collect votes from all visitors.</p></div>
+</section>
+<section class="section sand-section fanwall" id="fanwall">
+  <div class="section-heading centered"><span class="kicker">COMMUNITY LOVE</span><h2>Prajakta Mali Fan Tribute Wall</h2><p>Share your favorite role, a Marathi चारोळी (shayari), or a message of admiration for Prajakta Tai!</p></div>
+  <div class="wall-layout">
+    <form class="tribute-form" id="tributeForm"><h3>✦ Add Your Tribute</h3>
+      <label>Your name / Instagram handle<input id="fanName" required maxlength="40" placeholder="e.g., Rohan Kulkarni or @marathi_hit_12"></label>
+      <label>City (optional)<input id="fanCity" maxlength="40" placeholder="e.g., Pune, Mumbai, Pandharpur, Kolhapur"></label>
+      <label>Favorite role / era<select id="fanRole"><option>Phullwanti (Actor &amp; Producer)</option><option>Prajakta Prabha (Poet)</option><option>Maharashtrachi Hasyajatra</option><option>Chandramukhi</option><option>Julun Yeti Reshimgathi</option><option>Another favorite moment</option></select></label>
+      <label>Appreciation note or Marathi shayari<textarea id="fanMessage" required maxlength="450" placeholder="Write your heartfelt message or Marathi poetry lines here..."></textarea></label>
+      <button class="button gold-button full-width" type="submit">Add My Tribute ✨</button>
+      <p class="form-note">Demo preview only: entries are saved in this browser, not published to a shared website.</p>
+    </form>
+            </div></div>
+  </div>
+</section>
+</main>
+<footer class="site-footer"><a class="brand" href="#home"><span class="brand-mark">पा</span><span><b>PrajuVerse</b><small>A FAN-MADE TRIBUTE</small></span></a><p>Made with admiration by @marathi_hit_12 · एक सुंदर प्रवास, लाखो आठवणी!</p><small>Independent fan project. Not an official website and not affiliated with or endorsed by Prajakta Mali or her representatives. Images and factual details should be used with permission and verified before publication.</small></footer>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="script.js"></script>
+</body></html>
